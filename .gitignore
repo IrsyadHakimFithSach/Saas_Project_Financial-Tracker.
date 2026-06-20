@@ -1,0 +1,82 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== Distribusi / packaging =====
+dist/
+build/
+*.egg-info/
+
+# ===== Virtual environment =====
+venv/
+.venv/
+env/
+
+# ===== Secret / environment =====
+# Jangan commit secret. .env.example SENGAJA dikecualikan agar tetap jadi template.
+.env
+.env.*
+!.env.example
+
+# ===== Database lokal (SQLite) — tidak persisten & bukan data produksi =====
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# ===== Vercel =====
+.vercel
+.vercel/
+
+# ===== Testing =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Node (kalau nanti pakai tooling frontend) =====
+node_modules/
+
+# ===== Flask-Migrate (folder migrations/ tetap di-commit, kecuali cache) =====
+migrations/__pycache__/
+
+# ===== Editor / OS =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===== Tooling internal (jangan di-publish) =====
+.claude/
+
+# ============================================================================
+# Artefak LOKAL: materi akademik, dev-log, & data contoh.
+# Tetap tersimpan di disk untuk referensi pribadi, TIDAK ikut ke repo publik.
+# ============================================================================
+
+# Materi kuliah / tugas Data Warehouse
+dwh/
+ETLPROCESS.md
+Makalah_Data_Warehouse.md
+jawaban.md
+
+# Dev-log & catatan scratch
+LOG_UPDATE.md
+MOBILE_LOG_UPDATE.md
+PROGRESS.md
+TAHAPAN.md
+next_step.md
+struktur.md
+ver2.md
+vercel_done.md
+
+# Data contoh / dataset uji
+*.csv
+injectable/
+
+# Dokumen scaffolding AI (prompt internal, tidak relevan untuk publik)
+docs/prompts/
+docs/stitch/
+docs/superpowers/
